@@ -1,0 +1,7 @@
+k,added,gain,coverage,optimal_stack,optimal_coverage,segment
+1,Disney+,0.20496802034210299,0.44700983451491516,Disney+,0.44700983451491566,"all, popularity-weighted"
+2,Netflix,0.1438008148199454,0.5908106493348602,Disney+ + Netflix,0.5908106493348608,"all, popularity-weighted"
+3,HBO Max,0.08287128873048044,0.6736819380653409,Disney+ + HBO Max + Netflix,0.6736819380653415,"all, popularity-weighted"
+4,Amazon Prime Video,0.04395606653511888,0.7176380046004599,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.7176380046004603,"all, popularity-weighted"
+5,MagentaTV,0.03564250629057091,0.753280510891031,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix,0.7532805108910311,"all, popularity-weighted"
+6,Paramount+,0.030621222501403752,0.7839017333924349,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+,0.783901733392435,"all, popularity-weighted"
