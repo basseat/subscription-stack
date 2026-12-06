@@ -1,164 +1,89 @@
 # The Subscription Stack
 
-### How many streaming subscriptions do you really need in Germany?
+*How many streaming subscriptions do you actually need in Germany?*
 
-People often say streaming is now so split up that you need five or more subscriptions to keep up. I tested that with real data: Germany's 1,000 most popular films and series, and where each one can be watched today.
+I saw Christopher Nolan's *The Odyssey* in IMAX this summer. Five months later it's the second most popular film on TMDB in Germany, and you still can't stream it on a single subscription here. You can rent it or buy it, and that's it.
 
-## The short answer
+My own favourites aren't much better off. *Breaking Bad* is on Netflix, *The Americans* on Disney+, *The Expanse* and *Bosch* on Prime Video, and *True Detective* on HBO Max. Five shows, four services.
 
-- **You don't need five. Three is the sweet spot.** With Disney+, HBO Max and Netflix (€19.97 a month) you can watch 65% of popular titles.
-- **More subscriptions add very little.** Paying for all 10 big services (€80.90 a month) only gets you to 80%.
-- **Some titles you can't stream at all.** 1 in 6 popular titles is not on any subscription in Germany.
-- **New releases are the hardest.** For titles released in 2026, the same three services cover only 44%, and almost every new hit is exclusive to one service.
+You hear it a lot: streaming is so split up now that you need five or more subscriptions to keep up. I write [Against the Narrative](https://basseat.substack.com), where I check popular claims like that against the data, so I tested this one. I took Germany's 1,000 most popular films and series, looked up where each one can be watched today, and worked out the best combination of services at every budget.
 
 ![What each monthly budget buys](figures/02_what_money_buys.png)
 
-## Five things I found
+## What I found
 
-### 1. One in six popular titles can't be streamed on a subscription
+For most people, three subscriptions is enough. Disney+, HBO Max and Netflix together cost €19.97 a month and cover 65% of the list. If you add every other big service on top, you pay €80.90 a month and only get to 80%. Most of what those extra services carry, you could already watch somewhere else.
 
-- 84% are on at least one subscription or free service.
-- 7% can only be rented or bought, for example *Oppenheimer*.
-- 9% are not offered in Germany at all.
-
-![Where popular titles can be watched](figures/01_availability_split.png)
-
-### 2. After three subscriptions, each extra one adds little
-
-| Subscriptions | Best combination | Popular titles you can watch |
+| Subscriptions | Best combination | Share of popular titles you can watch |
 |---|---|---|
 | 1 | Disney+ | 41% |
 | 2 | Disney+, HBO Max | 55% |
 | 3 | Disney+, HBO Max, Netflix | 65% |
 | 5 | + Prime Video, WOW | 73% |
 
-Series are harder to collect than films. With the best six services you can watch 85% of popular films but only 70% of popular series.
+But some things you can't get at any price. About 1 in 6 popular titles isn't on any subscription in Germany: 7% can only be rented or bought, like *The Odyssey* and *Oppenheimer*, and 9% aren't offered here at all.
+
+![Where popular titles can be watched](figures/01_availability_split.png)
+
+Series turned out to be harder to collect than films. With the best six services you can watch 85% of the popular films but only 70% of the popular series. Of the 161 titles with no subscription home, 116 are series, old favourites like *Doctor Who*, *Midsomer Murders* and *3rd Rock from the Sun* among them.
 
 ![Films vs series](figures/03_coverage_by_k.png)
 
-### 3. Disney+ is the best single subscription
-
-- It has 286 of the 1,000 popular titles, more than any other service.
-- 57% of those are only on Disney+.
+If you could only pick one service, Disney+ carries the most of what's popular: 286 of the 1,000 titles, and more than half of those are on no other service.
 
 ![Who has what](figures/04_exclusivity.png)
 
-### 4. People follow the brand, not the size of the catalogue
-
-For each service, compare two numbers: its share of JustWatch users' interest, and its share of popular titles.
-
-- **Prime Video, Netflix and Apple TV** get much more interest than their number of titles would suggest.
-- **HBO Max, MagentaTV and RTL+** carry plenty of popular titles but get little interest.
+The part I found most interesting is how little a big catalogue seems to matter for attention. I set each service's share of JustWatch users' interest (from JustWatch's own quarterly reports) next to its share of the popular titles. Prime Video, Netflix and Apple TV get far more interest than their catalogues would suggest. HBO Max, MagentaTV and RTL+ carry a lot of popular titles but get much less interest. People seem to follow the brand.
 
 ![Interest vs catalogue](figures/05_interest_vs_catalogue.png)
 
-### 5. The gaps are mostly series
-
-- 161 popular titles aren't on any subscription in Germany. You can only rent or buy them, or not get them at all. 116 of them are series.
-- Examples: *Doctor Who*, *Midsomer Murders*, *3rd Rock from the Sun*.
-- JustWatch TV, JustWatch's new streaming service, carries 8 of the 1,000 titles today, and all 8 can also be found elsewhere.
-
 ## 2026 so far
 
-A single day can't show how the year went, and public data doesn't record where titles were streaming in January. So this part looks at the year from three angles that can be measured.
+One day's snapshot felt too thin, so I also looked at how the year went. Public data doesn't record where titles were streaming back in January, so I came at it from three angles that can be measured.
 
-### 1. Interest moved away from the big three
-
-JustWatch publishes Germany's streaming market shares every quarter. Comparing the end of 2025 with Q3 2026:
-
-- **Prime Video, Netflix and Disney+ each lost 2 points** of user interest (Prime Video 26% to 24%, Netflix 25% to 23%, Disney+ 19% to 17%). RTL+ also fell 2 points.
-- **HBO Max launched in January and reached 4%.** Apple TV and WOW gained 1 point each.
+**Interest moved away from the big three.** Between the end of 2025 and Q3 2026, Prime Video, Netflix and Disney+ each lost 2 points of user interest, and so did RTL+. HBO Max only launched in Germany in January and is already at 4%. Apple TV and WOW each picked up a point.
 
 ![Interest change in 2026](figures/07_interest_change_2026.png)
 
-### 2. The best-value stack got €2 more expensive
-
-- Netflix raised its ad plan from €4.99 to €6.99 in September. Joyn+ went from €6.99 to €8.99 in April.
-- Disney+, HBO Max and Netflix cost **€17.97 a month in January and €19.97 now** (+11%).
-- HBO Max goes up by €1 on 1 January 2027, so the same stack will cost €20.97.
+**The best-value stack got €2 more expensive.** Netflix raised its ad plan from €4.99 to €6.99 in September, so Disney+, HBO Max and Netflix went from €17.97 a month in January to €19.97 now. HBO Max adds another euro on 1 January 2027. (This keeps today's catalogues fixed and only changes the prices.)
 
 ![Stack cost January vs now](figures/08_stack_cost_2026.png)
 
-*This holds today's catalogues fixed and only changes the prices.*
-
-### 3. This year's own titles are harder to stream
-
-The same analysis, run on the 600 most popular titles first released in 2026 (300 films from January to early August, 300 series):
-
-- **73% are on a subscription or free service**, compared with 84% for the all-time top 1,000.
-- **23% of this year's films can only be rented or bought**, for example *The Odyssey* and *Minions & Monsters*. Big new films go to rental first and reach a subscription later.
-- **Free services cover only 3.5%** of this year's titles, compared with 16% overall.
-- **The same €19.97 stack covers only 44%** of 2026's titles, compared with 65% overall.
+**This year's own titles are the hardest to stream.** I ran the same analysis on the 600 most popular titles released in 2026 (300 films from January to early August, and 300 series). Only 73% are on a subscription or free service, against 84% for the all-time list. 23% of this year's films can only be rented or bought for now. And the same €19.97 stack covers just 44% of them.
 
 ![2026 titles vs all-time](figures/09_compare_2026.png)
 
-**Netflix is the best single service for 2026's titles** (31%), not Disney+. And almost everything new is exclusive: 95% of Netflix's 2026 titles, and all of HBO Max's, are on no other service. Streaming is most fragmented for new releases.
+This is where the "you need everything" feeling comes from, I think. For new releases, Netflix is the best single service, and almost every new hit sits on one service only: 95% of Netflix's 2026 titles and all of HBO Max's can't be found anywhere else. The older catalogue is spread out and overlapping; the new stuff is locked in.
 
 ![Who has 2026's titles](figures/10_who_has_2026.png)
 
-*About half of the 2026 titles with no offer at all are international films that may never be released in Germany. Anime is popular on TMDB worldwide, which is why Crunchyroll shows up strongly among 2026 series.*
+*A note on the 2026 numbers: about half of the titles with no offer at all are international films that may never come out in Germany, and anime is so popular on TMDB worldwide that Crunchyroll shows up more than I expected.*
 
-### From now on: a weekly snapshot
+Since one snapshot can't show change, the project now saves a new one every Monday. The [latest weekly numbers](data/history/LATEST.md) are compared with this snapshot from 6 December 2026, which is what everything else on this page describes.
 
-The project now saves a new snapshot every Monday, for both the top 1,000 and this year's releases. Over time this shows what a single day can't: which titles move between services, when new gaps open and close, and how coverage changes through the year.
+## If I were looking at this from inside JustWatch
 
-- **[Latest weekly numbers](data/history/LATEST.md)**: the newest figures in plain words, next to the 6 December snapshot.
-- Everything else on this page, including the charts, describes the 6 December snapshot and does not change.
+JustWatch sits right in the middle of this problem: it sees what people want to watch, and since October it runs its own streaming service. These are the things I'd look at first.
 
-## What this could mean for JustWatch
+**What JustWatch TV could license next.** There are 161 popular titles with no subscription home in Germany, and right now JustWatch TV carries 8 of the top 1,000, all of which are also available elsewhere. Ranked by popularity, the gap list is a good starting point for licensing, especially the older series nobody streams, which would sit well in the free, ad-supported tier. The 67 rent-only titles would fit the JustWatch TV Store, and for new releases that window matters even more: almost a quarter of this year's popular films can only be rented right now.
 
-JustWatch sits in the middle of this problem. It sees what people want to watch, and it now runs its own streaming service. Here is how each part of the business could use these findings.
+**A "best plan for my watchlist" feature.** People already keep their watchlists on JustWatch, and most of them have no easy way to know which two or three services cover their list for the least money. The same calculation I ran on the top 1,000 could run on each person's watchlist, with a sign-up link for every service it suggests.
 
-### JustWatch TV: which titles to license next
+**Campaigns for streamers that are hard to find.** HBO Max carries 10% of the popular titles but gets 4% of the interest, and 52 of its popular titles aren't on any other service. MagentaTV and RTL+ show the same pattern. The content is there; viewers just aren't finding it. People who have those titles on their watchlist but don't subscribe would be an obvious audience for a campaign.
 
-- **What the data shows:** 161 popular titles aren't on any subscription in Germany. 67 can only be rented or bought (like *Oppenheimer*), and 94 are not offered at all (like *3rd Rock from the Sun*). Most of the gaps are series. JustWatch TV currently carries 8 of the 1,000 popular titles, and all 8 are also on other services.
-- **Why it matters:** JustWatch TV's promise is to fill the gaps the other services leave. This list shows exactly where those gaps are among titles people already want.
-- **What JustWatch could do:** use the list as a licensing shortlist, ranked by popularity. Older library series that nobody streams are natural candidates for the free, ad-supported tier. The 67 rent-only titles are a natural fit for the JustWatch TV Store, so the rental happens inside JustWatch. For this year's releases the rental window matters even more: 23% of 2026's popular films can only be rented or bought right now.
+**Bundles and press stories.** Disney+ and HBO Max share only 11 popular titles, which makes them a strong pair for a bundle. And "three subscriptions are enough" is a story I'd happily read next to JustWatch's quarterly market-share reports.
 
-### The streaming guide: a "best plan for my watchlist" feature
+With JustWatch's own data this would get a lot sharper. I'd swap TMDB popularity for watchlist adds and searches that end without a result in Germany, run the calculation per user instead of on a top-1,000 list, and run the weekly snapshot daily and across countries.
 
-- **What the data shows:** three well-chosen services cover 65% of popular titles for €19.97 a month. After that, every extra subscription adds very little.
-- **Why it matters:** users already keep watchlists on JustWatch. Most of them don't know which combination of services covers their list best, and many pay for more than they need.
-- **What JustWatch could do:** run the same calculation on each user's watchlist and show the answer, for example: "These 2 services cover 80% of your list for €13 a month." Every answer is a sign-up click to a partner service, and a reason to keep the watchlist up to date.
-
-### JustWatch Media: which streamers need campaigns
-
-- **What the data shows:** some services carry far more popular titles than the interest they get. HBO Max carries 10% of popular titles but gets 4% of user interest, MagentaTV 8% vs. 2%, and RTL+ 7% vs. 3%. HBO Max alone has 52 popular titles that no other service carries.
-- **Why it matters:** these services don't have a content problem. They have a discovery problem: viewers don't know the titles are there. That is exactly what data-driven campaigns solve.
-- **What JustWatch could do:** pitch these services campaigns aimed at users who have their exclusive titles on a watchlist but don't subscribe yet. The numbers above are a ready-made opening for that conversation.
-
-### Partnerships and PR: new data stories
-
-- **What the data shows:** Disney+ and HBO Max share only 11 popular titles, so together they cover 55% for €12.98. Some pairs of services overlap a lot, others hardly at all.
-- **Why it matters:** this shows which services complement each other, which is useful for bundle partners such as telcos. "You only need three subscriptions" is also an easy story for the press, and it sits naturally next to JustWatch's quarterly market-share reports.
-- **What JustWatch could do:** add a "value for money" angle to the quarterly reports, and use the overlap figures in partner and bundle conversations.
-
-### What I would do next with JustWatch's own data
-
-This project uses public data only. With JustWatch's internal data it gets much sharper:
-
-1. **Measure demand directly.** Replace TMDB popularity with JustWatch watchlist adds and searches that end without a result in Germany.
-2. **Run it per user.** Calculate the best plan for each watchlist, not just for the top 1,000.
-3. **Track it over time.** The weekly snapshot already does this with public data; with JustWatch's data it could run daily and per country.
-
-*These are ideas based on public data, not tested recommendations.*
+These are ideas from public data, not tested recommendations.
 
 ## How I did it
 
-1. Took the 500 most popular films and the 500 most popular series.
-2. Looked up where each one can be watched in Germany today, using JustWatch's data.
-3. Grouped the offers by what a viewer actually pays for. For example, "HBO Max via Amazon" counts as HBO Max.
-4. For every monthly budget, let the computer find the combination of services that covers the most titles.
-5. Checked some titles by hand on JustWatch's website to make sure the data was right.
+I pulled the 500 most popular films and the 500 most popular series from TMDB, leaving out films still in cinemas and daily TV like news, talk shows and soaps. For each title I looked up where it can be watched in Germany today, using JustWatch's availability data through the TMDB API. I grouped the offers by what you actually pay for (an "HBO Max Amazon Channel" counts as HBO Max) and treated anything free as free. Then, for every number of subscriptions and every monthly budget, I let an optimiser find the combination that covers the most titles. I checked a few titles by hand on JustWatch to make sure the data matched; *Oppenheimer* and *Jaws* did.
 
-## Good to know
+A few things to keep in mind. Popularity here is TMDB's ranking, because JustWatch's own isn't public. The main results come from one day, 6 December 2026, and catalogues change every week. Prices are the cheapest monthly plan for each service, with ads where that's offered. The 2026 interest figures come from JustWatch's quarterly reports as published in the press, and every price has a source in `data/price_history_de_2026.csv`.
 
-- The main results are a snapshot from one day (6 December 2026). Catalogues change every week, which is why a new snapshot is now saved every Monday.
-- The 2026 interest figures come from JustWatch's quarterly market-share reports as published in the press; prices and their sources are in `data/price_history_de_2026.csv`.
-- "Popular" means TMDB's popularity ranking, not JustWatch's own.
-- Films still in cinemas are left out, and so are daily TV shows like news, talk shows and soaps.
-- Prices are the cheapest monthly plan for each service, with ads where that is offered.
-- Streaming availability data: [JustWatch](https://www.justwatch.com), via the TMDB API. This project uses the TMDB API but is not endorsed or certified by TMDB.
+Streaming availability data: [JustWatch](https://www.justwatch.com), via the TMDB API. This project uses the TMDB API but is not endorsed or certified by TMDB.
 
 The full walk-through, with every table, is in [`notebooks/subscription_stack.ipynb`](notebooks/subscription_stack.ipynb).
 
