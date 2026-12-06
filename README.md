@@ -57,16 +57,43 @@ For each service, compare two numbers: its share of JustWatch users' interest, a
 - Examples: *Doctor Who*, *Midsomer Murders*, *3rd Rock from the Sun*.
 - JustWatch TV, JustWatch's new streaming service, carries 8 of the 1,000 titles today, and all 8 can also be found elsewhere.
 
-## Why this matters
+## What this could mean for JustWatch
 
-| For | What the data shows | How it could be used |
-|---|---|---|
-| **Viewers** | Three well-chosen services cover most of what's popular | A "best plan for your watchlist" tool that tells each person which 2 or 3 subscriptions cover their list for the least money |
-| **JustWatch TV** | 161 popular titles aren't on any subscription | A shortlist of titles to license, ranked by how popular they are |
-| **Streaming services** | HBO Max, MagentaTV and RTL+ have the titles but not the interest | Campaigns that help viewers discover what is already in the catalogue |
-| **Bundle deals** | Disney+ and HBO Max share only 11 popular titles | A strong pair for a bundle: together they cover 55% for €12.98 |
+JustWatch sits in the middle of this problem. It sees what people want to watch, and it now runs its own streaming service. Here is how each part of the business could use these findings.
 
-These are ideas the data points to, not tested recommendations.
+### JustWatch TV: which titles to license next
+
+- **What the data shows:** 161 popular titles aren't on any subscription in Germany. 67 can only be rented or bought (like *Oppenheimer*), and 94 are not offered at all (like *3rd Rock from the Sun*). Most of the gaps are series. JustWatch TV currently carries 8 of the 1,000 popular titles, and all 8 are also on other services.
+- **Why it matters:** JustWatch TV's promise is to fill the gaps the other services leave. This list shows exactly where those gaps are among titles people already want.
+- **What JustWatch could do:** use the list as a licensing shortlist, ranked by popularity. Older library series that nobody streams are natural candidates for the free, ad-supported tier. The 67 rent-only titles are a natural fit for the JustWatch TV Store, so the rental happens inside JustWatch.
+
+### The streaming guide: a "best plan for my watchlist" feature
+
+- **What the data shows:** three well-chosen services cover 65% of popular titles for €19.97 a month. After that, every extra subscription adds very little.
+- **Why it matters:** users already keep watchlists on JustWatch. Most of them don't know which combination of services covers their list best, and many pay for more than they need.
+- **What JustWatch could do:** run the same calculation on each user's watchlist and show the answer, for example: "These 2 services cover 80% of your list for €13 a month." Every answer is a sign-up click to a partner service, and a reason to keep the watchlist up to date.
+
+### JustWatch Media: which streamers need campaigns
+
+- **What the data shows:** some services carry far more popular titles than the interest they get. HBO Max carries 10% of popular titles but gets 4% of user interest, MagentaTV 8% vs. 2%, and RTL+ 7% vs. 3%. HBO Max alone has 52 popular titles that no other service carries.
+- **Why it matters:** these services don't have a content problem. They have a discovery problem: viewers don't know the titles are there. That is exactly what data-driven campaigns solve.
+- **What JustWatch could do:** pitch these services campaigns aimed at users who have their exclusive titles on a watchlist but don't subscribe yet. The numbers above are a ready-made opening for that conversation.
+
+### Partnerships and PR: new data stories
+
+- **What the data shows:** Disney+ and HBO Max share only 11 popular titles, so together they cover 55% for €12.98. Some pairs of services overlap a lot, others hardly at all.
+- **Why it matters:** this shows which services complement each other, which is useful for bundle partners such as telcos. "You only need three subscriptions" is also an easy story for the press, and it sits naturally next to JustWatch's quarterly market-share reports.
+- **What JustWatch could do:** add a "value for money" angle to the quarterly reports, and use the overlap figures in partner and bundle conversations.
+
+### What I would do next with JustWatch's own data
+
+This project uses public data only. With JustWatch's internal data it gets much sharper:
+
+1. **Measure demand directly.** Replace TMDB popularity with JustWatch watchlist adds and searches that end without a result in Germany.
+2. **Run it per user.** Calculate the best plan for each watchlist, not just for the top 1,000.
+3. **Track it over time.** Re-run monthly to see which titles move between services and when new gaps open up.
+
+*These are ideas based on public data, not tested recommendations.*
 
 ## How I did it
 
