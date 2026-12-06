@@ -49,12 +49,16 @@ class TMDB:
         r.raise_for_status()
 
 
-def discover(api, media, n, today, min_votes):
+def discover(api, media, n, today, min_votes, year=None):
     if media == "movie":
         cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=THEATRICAL_WINDOW_DAYS)).isoformat()
         extra = {"primary_release_date.lte": cutoff}
+        if year:
+            extra["primary_release_date.gte"] = f"{year}-01-01"
     else:
         extra = {"first_air_date.lte": today, "without_genres": TV_EXCLUDED_GENRES}
+        if year:
+            extra["first_air_date.gte"] = f"{year}-01-01"
     rows, page = [], 1
     while len(rows) < n:
         d = api.get(f"/discover/{media}", sort_by="popularity.desc", page=page, language="de-DE",
@@ -105,22 +109,25 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--n", type=int, default=500, help="titles per media type")
     ap.add_argument("--min-votes", type=int, default=50)
+    ap.add_argument("--year", type=int, help="only titles first released in this year (writes data/raw_<year>/)")
     a = ap.parse_args()
+    raw = RAW.parent / f"raw_{a.year}" if a.year else RAW
     api = TMDB(load_key())
     today = dt.date.today().isoformat()
-    RAW.mkdir(parents=True, exist_ok=True)
-    titles = pd.concat([discover(api, m, a.n, today, a.min_votes) for m in ("movie", "tv")], ignore_index=True)
+    raw.mkdir(parents=True, exist_ok=True)
+    titles = pd.concat([discover(api, m, a.n, today, a.min_votes, a.year) for m in ("movie", "tv")], ignore_index=True)
     print(f"{len(titles)} titles")
     avail = availability(api, titles)
     provs = providers(api)
-    titles.to_csv(RAW / "titles.csv", index=False)
-    avail.to_csv(RAW / "availability.csv", index=False)
-    provs.to_csv(RAW / "providers.csv", index=False)
-    (RAW / "snapshot.json").write_text(json.dumps({
+    titles.to_csv(raw / "titles.csv", index=False)
+    avail.to_csv(raw / "availability.csv", index=False)
+    provs.to_csv(raw / "providers.csv", index=False)
+    (raw / "snapshot.json").write_text(json.dumps({
+        "release_year": a.year,
         "snapshot_date": today, "region": REGION, "titles_per_type": a.n, "min_votes": a.min_votes,
         "movie_release_cutoff_days": THEATRICAL_WINDOW_DAYS, "tv_excluded_genres": "news, talk, soap",
         "source": "TMDB API; watch-provider data by JustWatch"}, indent=2))
-    print(f"saved to {RAW}  ({len(avail)} availability rows)")
+    print(f"saved to {raw}  ({len(avail)} availability rows)")
 
 
 if __name__ == "__main__":

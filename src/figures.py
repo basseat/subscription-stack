@@ -24,12 +24,12 @@ plt.rcParams.update({
 })
 
 
-def _finish(fig, ax, title, subtitle, date, name, foot=0.62):
+def _finish(fig, ax, title, subtitle, date, name, foot=0.62, source=None):
     h, box = fig.get_figheight(), ax.get_position()
     x = 0.02
     fig.text(x, box.y1 + 0.52 / h, title, fontsize=13, weight="bold", ha="left")
     fig.text(x, box.y1 + 0.22 / h, subtitle, fontsize=9.5, color=INK2, ha="left")
-    fig.text(x, box.y0 - foot / h, SOURCE.format(date=date), fontsize=7.5, color=INK2, ha="left")
+    fig.text(x, box.y0 - foot / h, source or SOURCE.format(date=date), fontsize=7.5, color=INK2, ha="left")
     FIG.mkdir(exist_ok=True)
     fig.savefig(FIG / f"{name}.png", facecolor="white")
     return fig
@@ -155,6 +155,84 @@ def interest_vs_catalogue(sv, s):
                    s["snapshot_date"], "05_interest_vs_catalogue")
 
 
+def interest_change_2026(ic, s):
+    first, last = [c for c in ic.columns if c[:2] == "20"][0], [c for c in ic.columns if c[:2] == "20"][-1]
+    ic = ic.sort_values("change_pp")
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    colors = [ORANGE if v < 0 else BLUE if v > 0 else GRAY for v in ic.change_pp]
+    ax.barh(ic.service, ic.change_pp, color=colors, height=0.6, edgecolor="white", linewidth=2)
+    ax.axvline(0, color=INK2, linewidth=0.8)
+    for i, r in enumerate(ic.itertuples()):
+        v, end = r.change_pp, ic.iloc[i][last]
+        label = f"{v:+.0f} points  ({ic.iloc[i][first]:.0f}% to {end:.0f}%)" if v else f"no change ({end:.0f}%)"
+        if r.service == "HBO Max":
+            label = f"+{v:.0f} points  (launched Jan 2026, now {end:.0f}%)"
+        ax.text(v + (0.12 if v >= 0 else -0.12), i, label, va="center", ha="left" if v >= 0 else "right", fontsize=8.5)
+    ax.set_xlim(-5.5, 7.5); ax.tick_params(axis="y", length=0)
+    ax.set_xlabel("Change in share of JustWatch users' interest (percentage points)")
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    return _finish(fig, ax, "2026 so far: the big three lost ground, HBO Max and Apple TV gained",
+                   f"Change in each service's share of JustWatch users' interest in Germany, end of 2025 to Q3 2026",
+                   s["snapshot_date"], "07_interest_change_2026",
+                   source="Source: JustWatch quarterly SVOD market-share reports for Germany (Q4 2025 to Q3 2026), as published in the press.")
+
+
+def stack_cost_2026(sc, s):
+    fig, ax = plt.subplots(figsize=(8, 3.4))
+    sc = sc.iloc[::-1].reset_index(drop=True)
+    h = 0.36
+    for i, r in sc.iterrows():
+        ax.barh(i + h / 2, r.cost_jan_2026, height=h, color=LIGHT, edgecolor="white", linewidth=1.5)
+        ax.barh(i - h / 2, r.cost_dec_2026, height=h, color=BLUE, edgecolor="white", linewidth=1.5)
+        ax.text(r.cost_jan_2026 + 0.8, i + h / 2, f"€{r.cost_jan_2026:.2f} in January", va="center", fontsize=8.5, color=INK2)
+        ax.text(r.cost_dec_2026 + 0.8, i - h / 2, f"€{r.cost_dec_2026:.2f} now" + (f"  (+€{r.change_eur:.2f})" if r.change_eur else "  (no change)"),
+                va="center", fontsize=8.5, weight="bold")
+    ax.set_yticks(range(len(sc)))
+    names = {"Best 1": "Disney+", "Best 2": "Disney+ and HBO Max", "Best 3": "Disney+, HBO Max and Netflix"}
+    ax.set_yticklabels([f"{names.get(r.stack, r.stack)}\n{r.coverage_today:.0%} of popular titles" for r in sc.itertuples()], fontsize=9)
+    ax.tick_params(axis="y", length=0); ax.set_xlim(0, sc.cost_dec_2026.max() * 1.45)
+    ax.set_xlabel("Monthly cost (€, cheapest plan per service)")
+    ax.grid(axis="x", color=GRID, linewidth=0.8); ax.set_axisbelow(True)
+    return _finish(fig, ax, "The best-value stack got €2 more expensive this year",
+                   "Same services, January vs. December 2026 prices. Netflix's ad plan went from €4.99 to €6.99 in September",
+                   s["snapshot_date"], "08_stack_cost_2026",
+                   source="Prices: cheapest monthly plan per service in Germany, sources in data/price_history_de_2026.csv. HBO Max launched on 13 Jan 2026.")
+
+
+def compare_2026_split(cmp, s):
+    fig, ax = plt.subplots(figsize=(8, 2.4))
+    cmp = cmp.iloc[::-1].reset_index(drop=True)
+    for i, r in cmp.iterrows():
+        left = 0
+        for v, c, lab in [(r.subscription_or_free, BLUE, "on a subscription or free"),
+                          (r.rent_buy_only, ORANGE, "rent or buy only"), (r.not_available, GRAY, "not available")]:
+            ax.barh(i, v, left=left, color=c, height=0.55, edgecolor="white", linewidth=2, label=lab if i == 0 else None)
+            if v >= 0.06:
+                ax.text(left + v / 2, i, f"{v:.0%}", ha="center", va="center", color="white", fontsize=9, weight="bold")
+            left += v
+    ax.set_yticks(range(len(cmp))); ax.set_yticklabels([f"{r.set}\n({r.titles} titles)" for r in cmp.itertuples()], fontsize=9)
+    ax.tick_params(axis="y", length=0); ax.set_xlim(0, 1); ax.xaxis.set_major_formatter(PercentFormatter(1.0))
+    ax.legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.25), fontsize=8.5)
+    return _finish(fig, ax, "This year's titles are harder to stream than older ones",
+                   "Where you can watch 2026's most popular releases, compared with the all-time top 1,000", s["snapshot_date"],
+                   "09_compare_2026", foot=0.95, source="Source: JustWatch streaming data for Germany (via TMDB), {d}. 2026 releases = top 300 films (Jan to early Aug) + top 300 series first released in 2026.".format(d=s["snapshot_date"]))
+
+
+def who_has_2026(e26, s):
+    e = e26[~e26.service.str.startswith("Other") & (e26.service != "Free services (no subscription)")].head(8).iloc[::-1]
+    fig, ax = plt.subplots(figsize=(8, 3.6))
+    ax.barh(e.service, e.exclusive, color=BLUE, height=0.6, edgecolor="white", linewidth=2, label="Only on this service")
+    ax.barh(e.service, e.titles - e.exclusive, left=e.exclusive, color=LIGHT, height=0.6, edgecolor="white",
+            linewidth=2, label="Also on another service")
+    for i, r in enumerate(e.itertuples()):
+        ax.text(r.titles + 1.5, i, f"{r.titles} titles, {r.exclusive_share:.0%} only here", va="center", fontsize=8.5)
+    ax.set_xlim(0, e.titles.max() * 1.5); ax.set_xlabel("2026 releases on the service"); ax.tick_params(axis="y", length=0)
+    ax.legend(frameon=False, loc="lower right", fontsize=8.5)
+    return _finish(fig, ax, "Almost every 2026 hit is exclusive to one service",
+                   "How many of this year's 600 popular releases each service carries, and how many only it has",
+                   s["snapshot_date"], "10_who_has_2026", source="Source: JustWatch streaming data for Germany (via TMDB), {d}. 2026 releases = top 300 films (Jan to early Aug) + top 300 series first released in 2026.".format(d=s["snapshot_date"]))
+
+
 def main():
     s = json.loads((P / "summary.json").read_text())
     fr = pd.read_csv(P / "budget_frontier.csv")
@@ -164,6 +242,12 @@ def main():
     exclusivity(pd.read_csv(P / "exclusivity.csv"), s)
     interest_vs_catalogue(pd.read_csv(P / "share_vs_catalogue.csv"), s)
     budget_frontier(fr, s)
+    if (P / "interest_change_2026.csv").exists():
+        interest_change_2026(pd.read_csv(P / "interest_change_2026.csv"), s)
+        stack_cost_2026(pd.read_csv(P / "stack_cost_2026.csv"), s)
+    if (P / "compare_2026.csv").exists():
+        compare_2026_split(pd.read_csv(P / "compare_2026.csv"), s)
+        who_has_2026(pd.read_csv(P.parent / "processed_2026" / "exclusivity.csv"), s)
     print("figures written to", FIG)
 
 

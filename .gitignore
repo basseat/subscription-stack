@@ -1,6 +1,6 @@
 .env
 __pycache__/
 .ipynb_checkpoints/
-data/raw/
+data/raw*/
 .venv/
 .DS_Store

@@ -12,9 +12,9 @@ FREE_LABEL = "Free services (no subscription)"
 FREE = (FREE_LABEL,)
 
 
-def load():
-    titles = pd.read_csv(RAW / "titles.csv")
-    avail = pd.read_csv(RAW / "availability.csv")
+def load(raw=RAW):
+    titles = pd.read_csv(raw / "titles.csv")
+    avail = pd.read_csv(raw / "availability.csv")
     avail["service"] = avail.provider_name.map(normalise)
     # TMDB "ads" = free with ads (Pluto TV, Joyn Free, Freevee); paid ad tiers are listed as flatrate
     avail.loc[avail.monetization.isin(["free", "ads"]), "service"] = FREE_LABEL
@@ -31,10 +31,13 @@ def curve(titles, avail, label, k_max=6):
     return g
 
 
-def main():
+def main(dataset=""):
+    """dataset "" = the top 1,000; "2026" = titles first released in 2026 (data/raw_2026 -> data/processed_2026)."""
+    suffix = f"_{dataset}" if dataset else ""
+    raw, OUT = RAW.parent / f"raw{suffix}", RAW.parent / f"processed{suffix}"
     OUT.mkdir(parents=True, exist_ok=True)
-    titles, avail = load()
-    snap = json.loads((RAW / "snapshot.json").read_text())
+    titles, avail = load(raw)
+    snap = json.loads((raw / "snapshot.json").read_text())
     unmapped = sorted(avail.loc[avail.service.str.startswith("Other: ") & (avail.monetization == "flatrate"), "provider_name"].str.strip().unique())
 
     segments = {"all": titles, "movies": titles[titles.media_type == "movie"], "series": titles[titles.media_type == "tv"]}
@@ -102,4 +105,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1] if len(sys.argv) > 1 else "")

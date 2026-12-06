@@ -62,6 +62,22 @@ So far rank 1 and rank 480 count the same. Weighting each title by its popularit
 code("""pd.read_csv(P / "coverage_curve_weighted.csv")[["k", "optimal_stack", "optimal_coverage"]].rename(
     columns={"k": "subscriptions", "optimal_stack": "best combination", "optimal_coverage": "share covered (weighted)"})"""),
 md("""**What it means:** the picture barely changes. Disney+ is still the best first pick, the best three services are the same (Disney+, HBO Max, Netflix), and the curve still flattens after three, so the findings don't depend on how titles are weighted."""),
+md("""## 8. 2026 so far
+A single day can't show how the year went, and public data doesn't record where titles were streaming in January. Three angles that can be measured: how user interest moved (JustWatch's quarterly reports), how prices moved, and where this year's own releases can be streamed."""),
+code("""ic = pd.read_csv(P / "interest_change_2026.csv")
+F.interest_change_2026(ic, s)
+ic"""),
+md("""**What it means:** Prime Video, Netflix and Disney+ each lost 2 points of interest during 2026, while HBO Max went from launch in January to 4%."""),
+code("""sc = pd.read_csv(P / "stack_cost_2026.csv")
+F.stack_cost_2026(sc, s)
+sc[["stack", "services", "cost_jan_2026", "cost_dec_2026", "change_eur"]]"""),
+md("""**What it means:** with today's catalogues, the best-value stack costs €2 more than in January, all because Netflix raised its ad plan in September."""),
+code("""cmp = pd.read_csv(P / "compare_2026.csv")
+F.compare_2026_split(cmp, s)
+e26 = pd.read_csv(P.parent / "processed_2026" / "exclusivity.csv")
+F.who_has_2026(e26, s)
+cmp"""),
+md("""**What it means:** this year's titles are harder to stream. 23% of 2026's popular films can only be rented or bought, the same €19.97 stack covers 44% instead of 65%, and almost every new hit is exclusive to one service. Fragmentation is mainly a new-release problem."""),
 md("""## Keep in mind
 - Popularity is TMDB's measure, not JustWatch's own; it stands in for what people want to watch.
 - This is a snapshot from one day; catalogues change weekly.
