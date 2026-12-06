@@ -1,4 +1,5 @@
 {
+  "release_year": null,
   "snapshot_date": "2026-12-06",
   "region": "DE",
   "titles_per_type": 500,
@@ -7,151 +8,151 @@
   "tv_excluded_genres": "news, talk, soap",
   "source": "TMDB API; watch-provider data by JustWatch",
   "titles": 1000,
-  "share_watchable_on_any_subscription_or_free": 0.839,
+  "share_watchable_on_any_subscription_or_free": 0.84,
   "share_rent_buy_only": 0.067,
-  "share_not_available": 0.094,
-  "coverage_free_only": 0.159,
+  "share_not_available": 0.093,
+  "coverage_free_only": 0.16,
   "best_single_service": "Disney+",
   "coverage_by_k_optimal": {
-    "1": 0.412,
-    "2": 0.549,
-    "3": 0.649,
-    "4": 0.693,
-    "5": 0.73,
-    "6": 0.757
+    "1": 0.413,
+    "2": 0.55,
+    "3": 0.65,
+    "4": 0.694,
+    "5": 0.731,
+    "6": 0.758
   },
   "budget_frontier": [
     {
       "budget_eur": 0,
       "stack": "",
       "monthly_eur": 0,
-      "coverage": 0.159
+      "coverage": 0.16
     },
     {
       "budget_eur": 6,
       "stack": "HBO Max",
       "monthly_eur": 5.99,
-      "coverage": 0.304
+      "coverage": 0.305
     },
     {
       "budget_eur": 7,
       "stack": "Disney+",
       "monthly_eur": 6.99,
-      "coverage": 0.412
+      "coverage": 0.413
     },
     {
       "budget_eur": 13,
       "stack": "Disney+ + HBO Max",
       "monthly_eur": 12.98,
-      "coverage": 0.549
+      "coverage": 0.55
     },
     {
       "budget_eur": 19,
       "stack": "Disney+ + HBO Max + Paramount+",
       "monthly_eur": 18.97,
-      "coverage": 0.595
+      "coverage": 0.596
     },
     {
       "budget_eur": 20,
       "stack": "Disney+ + HBO Max + Netflix",
       "monthly_eur": 19.97,
-      "coverage": 0.649
+      "coverage": 0.65
     },
     {
       "budget_eur": 26,
       "stack": "Disney+ + HBO Max + Netflix + Paramount+",
       "monthly_eur": 25.96,
-      "coverage": 0.685
+      "coverage": 0.686
     },
     {
       "budget_eur": 29,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix",
       "monthly_eur": 28.96,
-      "coverage": 0.693
+      "coverage": 0.694
     },
     {
       "budget_eur": 32,
       "stack": "Disney+ + HBO Max + Netflix + Paramount+ + RTL+",
       "monthly_eur": 31.95,
-      "coverage": 0.713
+      "coverage": 0.714
     },
     {
       "budget_eur": 35,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+",
       "monthly_eur": 34.95,
-      "coverage": 0.727
+      "coverage": 0.728
     },
     {
       "budget_eur": 39,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky",
       "monthly_eur": 38.94,
-      "coverage": 0.73
+      "coverage": 0.731
     },
     {
       "budget_eur": 41,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+",
       "monthly_eur": 40.94,
-      "coverage": 0.752
+      "coverage": 0.753
     },
     {
       "budget_eur": 45,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky",
       "monthly_eur": 44.93,
-      "coverage": 0.754
+      "coverage": 0.755
     },
     {
       "budget_eur": 46,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+",
       "monthly_eur": 45.95,
-      "coverage": 0.757
+      "coverage": 0.758
     },
     {
       "budget_eur": 50,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+",
       "monthly_eur": 49.93,
-      "coverage": 0.761
+      "coverage": 0.762
     },
     {
       "budget_eur": 51,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky",
       "monthly_eur": 50.92,
-      "coverage": 0.776
+      "coverage": 0.777
     },
     {
       "budget_eur": 52,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+",
       "monthly_eur": 51.94,
-      "coverage": 0.777
+      "coverage": 0.778
     },
     {
       "budget_eur": 60,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky",
       "monthly_eur": 59.91,
-      "coverage": 0.785
+      "coverage": 0.786
     },
     {
       "budget_eur": 62,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
       "monthly_eur": 61.92,
-      "coverage": 0.793
+      "coverage": 0.794
     },
     {
       "budget_eur": 71,
       "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
       "monthly_eur": 70.91,
-      "coverage": 0.796
+      "coverage": 0.797
     },
     {
       "budget_eur": 72,
       "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
       "monthly_eur": 71.91,
-      "coverage": 0.799
+      "coverage": 0.8
     },
     {
       "budget_eur": 81,
       "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
       "monthly_eur": 80.9,
-      "coverage": 0.802
+      "coverage": 0.803
     }
   ],
   "unmapped_providers": [

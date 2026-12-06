@@ -1,23 +1,23 @@
 budget_eur,stack,monthly_eur,coverage
-0,,0.0,0.159
-6,HBO Max,5.99,0.304
-7,Disney+,6.99,0.412
-13,Disney+ + HBO Max,12.98,0.549
-19,Disney+ + HBO Max + Paramount+,18.97,0.595
-20,Disney+ + HBO Max + Netflix,19.97,0.649
-26,Disney+ + HBO Max + Netflix + Paramount+,25.96,0.685
-29,Amazon Prime Video + Disney+ + HBO Max + Netflix,28.96,0.693
-32,Disney+ + HBO Max + Netflix + Paramount+ + RTL+,31.95,0.713
-35,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+,34.95,0.727
-39,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,38.94,0.73
-41,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+,40.94,0.752
-45,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky,44.93,0.754
-46,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+,45.95,0.757
-50,Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+,49.93,0.761
-51,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky,50.92,0.776
-52,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+,51.94,0.777
-60,Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky,59.91,0.785
-62,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,61.92,0.793
-71,Amazon Prime Video + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,70.91,0.796
-72,Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,71.91,0.799
-81,Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,80.9,0.802
+0,,0.0,0.16
+6,HBO Max,5.99,0.305
+7,Disney+,6.99,0.413
+13,Disney+ + HBO Max,12.98,0.55
+19,Disney+ + HBO Max + Paramount+,18.97,0.596
+20,Disney+ + HBO Max + Netflix,19.97,0.65
+26,Disney+ + HBO Max + Netflix + Paramount+,25.96,0.686
+29,Amazon Prime Video + Disney+ + HBO Max + Netflix,28.96,0.694
+32,Disney+ + HBO Max + Netflix + Paramount+ + RTL+,31.95,0.714
+35,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+,34.95,0.728
+39,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,38.94,0.731
+41,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+,40.94,0.753
+45,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky,44.93,0.755
+46,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+,45.95,0.758
+50,Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+,49.93,0.762
+51,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky,50.92,0.777
+52,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+,51.94,0.778
+60,Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky,59.91,0.786
+62,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,61.92,0.794
+71,Amazon Prime Video + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,70.91,0.797
+72,Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,71.91,0.8
+81,Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,80.9,0.803

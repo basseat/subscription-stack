@@ -1,19 +1,19 @@
 k,added,gain,coverage,optimal_stack,optimal_coverage,segment
-1,Disney+,0.253,0.412,Disney+,0.412,all
-2,HBO Max,0.137,0.549,Disney+ + HBO Max,0.549,all
-3,Netflix,0.1,0.649,Disney+ + HBO Max + Netflix,0.649,all
-4,Amazon Prime Video,0.044,0.693,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.693,all
-5,WOW / Sky,0.037,0.73,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,0.73,all
-6,Paramount+,0.024,0.754,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+,0.757,all
+1,Disney+,0.253,0.413,Disney+,0.413,all
+2,HBO Max,0.137,0.55,Disney+ + HBO Max,0.55,all
+3,Netflix,0.1,0.65,Disney+ + HBO Max + Netflix,0.65,all
+4,Amazon Prime Video,0.044,0.694,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.694,all
+5,WOW / Sky,0.037,0.731,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,0.731,all
+6,Paramount+,0.024,0.755,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+,0.758,all
 1,Disney+,0.356,0.436,Disney+,0.436,movies
 2,HBO Max,0.19,0.626,Disney+ + HBO Max,0.626,movies
 3,MagentaTV,0.086,0.712,Disney+ + HBO Max + MagentaTV,0.712,movies
 4,Netflix,0.07,0.782,Disney+ + HBO Max + MagentaTV + Netflix,0.782,movies
 5,Amazon Prime Video,0.036,0.818,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix,0.818,movies
 6,WOW / Sky,0.03,0.848,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + WOW / Sky,0.848,movies
-1,Netflix,0.158,0.396,Netflix,0.396,series
-2,Disney+,0.122,0.518,Disney+ + Netflix,0.518,series
-3,HBO Max,0.068,0.586,Disney+ + HBO Max + Netflix,0.586,series
-4,Amazon Prime Video,0.04,0.626,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.626,series
-5,Crunchyroll,0.036,0.662,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix,0.662,series
-6,Paramount+,0.036,0.698,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix + Paramount+,0.698,series
+1,Netflix,0.158,0.398,Netflix,0.398,series
+2,Disney+,0.122,0.52,Disney+ + Netflix,0.52,series
+3,HBO Max,0.068,0.588,Disney+ + HBO Max + Netflix,0.588,series
+4,Amazon Prime Video,0.04,0.628,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.628,series
+5,Crunchyroll,0.036,0.664,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix,0.664,series
+6,Paramount+,0.036,0.7,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix + Paramount+,0.7,series
