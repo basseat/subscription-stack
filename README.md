@@ -100,7 +100,10 @@ The same analysis, run on the 600 most popular titles first released in 2026 (30
 
 ### From now on: a weekly snapshot
 
-The project now saves a new snapshot every Monday (see `data/history/`). Over time this shows what a single day can't: which titles move between services, when new gaps open and close, and how coverage changes through the year.
+The project now saves a new snapshot every Monday, for both the top 1,000 and this year's releases. Over time this shows what a single day can't: which titles move between services, when new gaps open and close, and how coverage changes through the year.
+
+- **[Latest weekly numbers](data/history/LATEST.md)**: the newest figures in plain words, next to the 6 December snapshot.
+- Everything else on this page, including the charts, describes the 6 December snapshot and does not change.
 
 ## What this could mean for JustWatch
 
@@ -176,8 +179,8 @@ The full walk-through, with every table, is in [`notebooks/subscription_stack.ip
 | `src/analyse.py` | Builds every results table in `data/processed/` |
 | `src/figures.py` | Draws the charts in `figures/` |
 | `src/year2026.py` | The "2026 so far" tables: interest change, stack cost, 2026 releases vs all-time |
-| `src/snapshot.py` | Archives each week's results in `data/history/` |
-| `.github/workflows/weekly-snapshot.yml` | Runs the whole pipeline every Monday on GitHub (needs a `TMDB_API_KEY` repository secret) |
+| `src/snapshot.py` | Adds each week's results to `data/history/` (`weekly_metrics.csv`, `service_titles.csv`, per-week tables, `LATEST.md`) |
+| `.github/workflows/weekly-snapshot.yml` | Runs the download, analysis and archive every Monday on GitHub and commits only `data/history/` (needs a `TMDB_API_KEY` repository secret) |
 | `notebooks/subscription_stack.ipynb` | The full walk-through with tables |
 
 ```bash
@@ -189,6 +192,7 @@ python src/analyse.py         # writes data/processed/
 python src/fetch.py --year 2026 --n 300 --min-votes 20   # this year's releases
 python src/analyse.py 2026    # writes data/processed_2026/
 python src/year2026.py        # 2026 so far tables
+python src/snapshot.py        # add this week to data/history/
 python src/figures.py         # writes figures/
 pytest -q
 ```

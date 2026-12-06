@@ -1,7 +1,7 @@
 k,added,gain,coverage,optimal_stack,optimal_coverage,segment
-1,Netflix,0.2680474513909165,0.30315193753292846,Netflix,0.30315193753292846,"all, popularity-weighted"
-2,Amazon Prime Video,0.11497018837836483,0.4181221259112933,Amazon Prime Video + Netflix,0.4181221259112933,"all, popularity-weighted"
-3,Disney+,0.11198438498454936,0.5301065108958426,Amazon Prime Video + Disney+ + Netflix,0.5301065108958426,"all, popularity-weighted"
-4,Crunchyroll,0.0926407639284348,0.6227472748242775,Amazon Prime Video + Crunchyroll + Disney+ + Netflix,0.6227472748242775,"all, popularity-weighted"
-5,HBO Max,0.05891685897195955,0.681664133796237,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix,0.681664133796237,"all, popularity-weighted"
-6,WOW / Sky,0.03604079616787169,0.7177049299641086,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix + WOW / Sky,0.7177049299641086,"all, popularity-weighted"
+1,Netflix,0.26804745139091685,0.30315193753292885,Netflix,0.3031519375329289,"all, popularity-weighted"
+2,Amazon Prime Video,0.11497018837836492,0.41812212591129355,Amazon Prime Video + Netflix,0.4181221259112935,"all, popularity-weighted"
+3,Disney+,0.1119843849845495,0.530106510895843,Amazon Prime Video + Disney+ + Netflix,0.530106510895843,"all, popularity-weighted"
+4,Crunchyroll,0.09264076392843495,0.6227472748242784,Amazon Prime Video + Crunchyroll + Disney+ + Netflix,0.6227472748242779,"all, popularity-weighted"
+5,HBO Max,0.058916858971959626,0.6816641337962371,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix,0.6816641337962376,"all, popularity-weighted"
+6,WOW / Sky,0.03604079616787174,0.7177049299641092,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix + WOW / Sky,0.7177049299641093,"all, popularity-weighted"

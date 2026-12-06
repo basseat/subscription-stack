@@ -1,0 +1,139 @@
+{
+  "release_year": 2026,
+  "snapshot_date": "2026-12-06",
+  "region": "DE",
+  "titles_per_type": 300,
+  "min_votes": 20,
+  "movie_release_cutoff_days": 120,
+  "tv_excluded_genres": "news, talk, soap",
+  "source": "TMDB API; watch-provider data by JustWatch",
+  "titles": 600,
+  "share_watchable_on_any_subscription_or_free": 0.727,
+  "share_rent_buy_only": 0.117,
+  "share_not_available": 0.157,
+  "coverage_free_only": 0.035,
+  "best_single_service": "Netflix",
+  "coverage_by_k_optimal": {
+    "1": 0.31,
+    "2": 0.403,
+    "3": 0.493,
+    "4": 0.56,
+    "5": 0.618,
+    "6": 0.653
+  },
+  "budget_frontier": [
+    {
+      "budget_eur": 0,
+      "stack": "",
+      "monthly_eur": 0,
+      "coverage": 0.035
+    },
+    {
+      "budget_eur": 6,
+      "stack": "HBO Max",
+      "monthly_eur": 5.99,
+      "coverage": 0.0933
+    },
+    {
+      "budget_eur": 7,
+      "stack": "Netflix",
+      "monthly_eur": 6.99,
+      "coverage": 0.31
+    },
+    {
+      "budget_eur": 13,
+      "stack": "HBO Max + Netflix",
+      "monthly_eur": 12.98,
+      "coverage": 0.3683
+    },
+    {
+      "budget_eur": 14,
+      "stack": "Disney+ + Netflix",
+      "monthly_eur": 13.98,
+      "coverage": 0.3783
+    },
+    {
+      "budget_eur": 16,
+      "stack": "Amazon Prime Video + Netflix",
+      "monthly_eur": 15.98,
+      "coverage": 0.4033
+    },
+    {
+      "budget_eur": 20,
+      "stack": "Disney+ + HBO Max + Netflix",
+      "monthly_eur": 19.97,
+      "coverage": 0.4367
+    },
+    {
+      "budget_eur": 22,
+      "stack": "Amazon Prime Video + HBO Max + Netflix",
+      "monthly_eur": 21.97,
+      "coverage": 0.4617
+    },
+    {
+      "budget_eur": 23,
+      "stack": "Amazon Prime Video + Disney+ + Netflix",
+      "monthly_eur": 22.97,
+      "coverage": 0.4717
+    },
+    {
+      "budget_eur": 28,
+      "stack": "Amazon Prime Video + HBO Max + Netflix + Paramount+",
+      "monthly_eur": 27.96,
+      "coverage": 0.4867
+    },
+    {
+      "budget_eur": 29,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix",
+      "monthly_eur": 28.96,
+      "coverage": 0.53
+    },
+    {
+      "budget_eur": 35,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+",
+      "monthly_eur": 34.95,
+      "coverage": 0.555
+    },
+    {
+      "budget_eur": 39,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky",
+      "monthly_eur": 38.94,
+      "coverage": 0.565
+    },
+    {
+      "budget_eur": 45,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky",
+      "monthly_eur": 44.93,
+      "coverage": 0.5867
+    },
+    {
+      "budget_eur": 49,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Netflix + WOW / Sky",
+      "monthly_eur": 48.93,
+      "coverage": 0.59
+    },
+    {
+      "budget_eur": 55,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky",
+      "monthly_eur": 54.92,
+      "coverage": 0.6117
+    },
+    {
+      "budget_eur": 66,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + WOW / Sky",
+      "monthly_eur": 65.92,
+      "coverage": 0.6167
+    }
+  ],
+  "unmapped_providers": [
+    "Animation Digital Network",
+    "Anime Digital Network Amazon Channel",
+    "Aniverse Amazon Channel",
+    "Bloody Movies Amazon Channel",
+    "Hayu",
+    "HistoryPlay Amazon Channel",
+    "MGM Plus Amazon Channel",
+    "Rakuten Viki",
+    "Sun Nxt"
+  ]
+}

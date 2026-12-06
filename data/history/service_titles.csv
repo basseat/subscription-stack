@@ -1,75 +1,96 @@
-date,service,titles,exclusive
-2026-12-06,ARD Plus,5,0
-2026-12-06,Amazon Prime Video,162,25
-2026-12-06,Apple TV,12,6
-2026-12-06,Crunchyroll,40,15
-2026-12-06,Disney+,286,164
-2026-12-06,Free services (no subscription),160,36
-2026-12-06,HBO Max,160,52
-2026-12-06,Joyn,34,1
-2026-12-06,JustWatch TV Plus,6,0
-2026-12-06,MUBI,5,1
-2026-12-06,MagentaTV,126,7
-2026-12-06,Netflix,189,53
-2026-12-06,Other: AXN Black Amazon Channel,8,0
-2026-12-06,Other: AXN White Amazon Channel,4,0
-2026-12-06,Other: Allstars Amazon Channel,9,0
-2026-12-06,Other: Amasia+ Amazon Channel,1,0
-2026-12-06,Other: Amazon Arthaus Channel,15,0
-2026-12-06,Other: Animation Digital Network,6,0
-2026-12-06,Other: Anime Digital Network Amazon Channel,7,0
-2026-12-06,Other: Aniverse Amazon Channel,7,1
-2026-12-06,Other: Arthaus+,10,0
-2026-12-06,Other: Arthaus+ Apple TV channel,15,0
-2026-12-06,Other: Arthouse CNMA Amazon Channel,7,0
-2026-12-06,Other: ArthouseCNMA,5,0
-2026-12-06,Other: BATTLEZONE Amazon Channel,1,0
-2026-12-06,Other: BBC Player Amazon Channel,8,3
-2026-12-06,Other: Bloodstream,1,0
-2026-12-06,Other: CineMix+ Amazon Channel,8,0
-2026-12-06,Other: Cinema of Hearts Amazon Channel,4,0
-2026-12-06,Other: Filmlegenden Amazon Channel,12,0
-2026-12-06,Other: Filmtastic,10,0
-2026-12-06,Other: Filmtastic Amazon Channel,13,1
-2026-12-06,Other: Fix And Foxi Amazon Channel,1,0
-2026-12-06,Other: FlimmerkisteTV Amazon Channel,1,0
-2026-12-06,Other: Galactic Stream Amazon Channel,2,0
-2026-12-06,Other: Hayu,3,0
-2026-12-06,Other: Hayu Amazon Channel,2,0
-2026-12-06,Other: Hoichoi,1,1
-2026-12-06,Other: Home of Horror,5,0
-2026-12-06,Other: Home of Horror Amazon Channel,5,0
-2026-12-06,Other: Kabel Eins Classics Amazon Channel,18,0
-2026-12-06,Other: Kinderwelt Amazon Channel,2,0
-2026-12-06,Other: Kixi,1,0
-2026-12-06,Other: Kixi Select Amazon Channel,1,0
-2026-12-06,Other: Kocowa,1,0
-2026-12-06,Other: Lionsgate+ Amazon Channel,7,1
-2026-12-06,Other: MGM Plus Amazon Channel,13,0
-2026-12-06,Other: Made in Europe Amazon Channel,2,0
-2026-12-06,Other: Moviedome Plus Amazon Channel,5,0
-2026-12-06,Other: NFL Game Pass Amazon Channel,1,0
-2026-12-06,Other: Netzkino Select Amazon Channel,1,0
-2026-12-06,Other: OUTtv Amazon Channel,1,0
-2026-12-06,Other: ProSieben Fun Amazon Channel,10,0
-2026-12-06,Other: RTL Crime Amazon Channel,5,0
-2026-12-06,Other: RTL Passion Amazon Channel,5,0
-2026-12-06,Other: Rakuten Viki,1,0
-2026-12-06,Other: Sat.1 emotions Amazon Channel,2,0
-2026-12-06,Other: Seven Entertainment Amazon Channel,30,0
-2026-12-06,Other: Shahid VIP,1,0
-2026-12-06,Other: Sony Pictures Core Amazon Channel,12,5
-2026-12-06,Other: Sooner,1,1
-2026-12-06,Other: Studiocanal Presents ALLSTARS Amazon Channel,9,0
-2026-12-06,Other: Superfresh Amazon Channel,4,0
-2026-12-06,Other: Terra X Amazon Channel,1,0
-2026-12-06,Other: Thrillbox Amazon Channel,2,0
-2026-12-06,Other: Viaplay Amazon Channel,1,0
-2026-12-06,Other: WOW Presents Plus,1,0
-2026-12-06,Other: YouTube Premium,1,0
-2026-12-06,Other: ZDF Krimi Amazon Channel,2,0
-2026-12-06,Other: ZDF Select Amazon Channel,2,0
-2026-12-06,Other: filmingo,2,0
-2026-12-06,Paramount+,85,14
-2026-12-06,RTL+,111,9
-2026-12-06,WOW / Sky,115,13
+date,set,service,titles,exclusive
+2026-12-06,releases_2026,Amazon Prime Video,58,53
+2026-12-06,releases_2026,Apple TV,17,15
+2026-12-06,releases_2026,Crunchyroll,58,53
+2026-12-06,releases_2026,Disney+,44,40
+2026-12-06,releases_2026,Free services (no subscription),21,5
+2026-12-06,releases_2026,HBO Max,35,35
+2026-12-06,releases_2026,MUBI,3,3
+2026-12-06,releases_2026,MagentaTV,4,3
+2026-12-06,releases_2026,Netflix,166,158
+2026-12-06,releases_2026,Other: Animation Digital Network,4,0
+2026-12-06,releases_2026,Other: Anime Digital Network Amazon Channel,4,0
+2026-12-06,releases_2026,Other: Aniverse Amazon Channel,4,1
+2026-12-06,releases_2026,Other: Bloody Movies Amazon Channel,1,1
+2026-12-06,releases_2026,Other: Hayu,1,0
+2026-12-06,releases_2026,Other: HistoryPlay Amazon Channel,1,0
+2026-12-06,releases_2026,Other: MGM Plus Amazon Channel,8,5
+2026-12-06,releases_2026,Other: Rakuten Viki,13,0
+2026-12-06,releases_2026,Other: Sun Nxt,1,1
+2026-12-06,releases_2026,Paramount+,15,13
+2026-12-06,releases_2026,RTL+,2,0
+2026-12-06,releases_2026,WOW / Sky,21,15
+2026-12-06,top_1000,ARD Plus,5,0
+2026-12-06,top_1000,Amazon Prime Video,162,25
+2026-12-06,top_1000,Apple TV,12,6
+2026-12-06,top_1000,Crunchyroll,40,15
+2026-12-06,top_1000,Disney+,286,164
+2026-12-06,top_1000,Free services (no subscription),159,35
+2026-12-06,top_1000,HBO Max,160,52
+2026-12-06,top_1000,Joyn,34,1
+2026-12-06,top_1000,JustWatch TV Plus,6,0
+2026-12-06,top_1000,MUBI,5,1
+2026-12-06,top_1000,MagentaTV,127,7
+2026-12-06,top_1000,Netflix,189,53
+2026-12-06,top_1000,Other: AXN Black Amazon Channel,8,0
+2026-12-06,top_1000,Other: AXN White Amazon Channel,4,0
+2026-12-06,top_1000,Other: Allstars Amazon Channel,9,0
+2026-12-06,top_1000,Other: Amasia+ Amazon Channel,1,0
+2026-12-06,top_1000,Other: Amazon Arthaus Channel,15,0
+2026-12-06,top_1000,Other: Animation Digital Network,6,0
+2026-12-06,top_1000,Other: Anime Digital Network Amazon Channel,7,0
+2026-12-06,top_1000,Other: Aniverse Amazon Channel,7,1
+2026-12-06,top_1000,Other: Arthaus+,10,0
+2026-12-06,top_1000,Other: Arthaus+ Apple TV channel,15,0
+2026-12-06,top_1000,Other: Arthouse CNMA Amazon Channel,7,0
+2026-12-06,top_1000,Other: ArthouseCNMA,5,0
+2026-12-06,top_1000,Other: BATTLEZONE Amazon Channel,1,0
+2026-12-06,top_1000,Other: BBC Player Amazon Channel,8,3
+2026-12-06,top_1000,Other: Bloodstream,1,0
+2026-12-06,top_1000,Other: CineMix+ Amazon Channel,8,0
+2026-12-06,top_1000,Other: Cinema of Hearts Amazon Channel,4,0
+2026-12-06,top_1000,Other: Filmlegenden Amazon Channel,12,0
+2026-12-06,top_1000,Other: Filmtastic,10,0
+2026-12-06,top_1000,Other: Filmtastic Amazon Channel,13,1
+2026-12-06,top_1000,Other: Fix And Foxi Amazon Channel,1,0
+2026-12-06,top_1000,Other: FlimmerkisteTV Amazon Channel,1,0
+2026-12-06,top_1000,Other: Galactic Stream Amazon Channel,2,0
+2026-12-06,top_1000,Other: Hayu,3,0
+2026-12-06,top_1000,Other: Hayu Amazon Channel,2,0
+2026-12-06,top_1000,Other: Hoichoi,1,1
+2026-12-06,top_1000,Other: Home of Horror,5,0
+2026-12-06,top_1000,Other: Home of Horror Amazon Channel,5,0
+2026-12-06,top_1000,Other: Kabel Eins Classics Amazon Channel,18,0
+2026-12-06,top_1000,Other: Kinderwelt Amazon Channel,2,0
+2026-12-06,top_1000,Other: Kixi,1,0
+2026-12-06,top_1000,Other: Kixi Select Amazon Channel,1,0
+2026-12-06,top_1000,Other: Kocowa,1,0
+2026-12-06,top_1000,Other: Lionsgate+ Amazon Channel,7,1
+2026-12-06,top_1000,Other: MGM Plus Amazon Channel,13,0
+2026-12-06,top_1000,Other: Made in Europe Amazon Channel,2,0
+2026-12-06,top_1000,Other: Moviedome Plus Amazon Channel,5,0
+2026-12-06,top_1000,Other: NFL Game Pass Amazon Channel,1,0
+2026-12-06,top_1000,Other: Netzkino Select Amazon Channel,1,0
+2026-12-06,top_1000,Other: OUTtv Amazon Channel,1,0
+2026-12-06,top_1000,Other: ProSieben Fun Amazon Channel,10,0
+2026-12-06,top_1000,Other: RTL Crime Amazon Channel,5,0
+2026-12-06,top_1000,Other: RTL Passion Amazon Channel,5,0
+2026-12-06,top_1000,Other: Rakuten Viki,1,0
+2026-12-06,top_1000,Other: Sat.1 emotions Amazon Channel,2,0
+2026-12-06,top_1000,Other: Seven Entertainment Amazon Channel,30,0
+2026-12-06,top_1000,Other: Shahid VIP,1,0
+2026-12-06,top_1000,Other: Sony Pictures Core Amazon Channel,12,5
+2026-12-06,top_1000,Other: Sooner,1,1
+2026-12-06,top_1000,Other: Studiocanal Presents ALLSTARS Amazon Channel,9,0
+2026-12-06,top_1000,Other: Superfresh Amazon Channel,4,0
+2026-12-06,top_1000,Other: Terra X Amazon Channel,1,0
+2026-12-06,top_1000,Other: Thrillbox Amazon Channel,2,0
+2026-12-06,top_1000,Other: Viaplay Amazon Channel,1,0
+2026-12-06,top_1000,Other: WOW Presents Plus,1,0
+2026-12-06,top_1000,Other: YouTube Premium,1,0
+2026-12-06,top_1000,Other: ZDF Krimi Amazon Channel,2,0
+2026-12-06,top_1000,Other: ZDF Select Amazon Channel,2,0
+2026-12-06,top_1000,Other: filmingo,2,0
+2026-12-06,top_1000,Paramount+,85,14
+2026-12-06,top_1000,RTL+,111,9
+2026-12-06,top_1000,WOW / Sky,115,13
