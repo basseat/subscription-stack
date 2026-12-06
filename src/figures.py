@@ -68,8 +68,8 @@ def budget_frontier(fr, s):
     ax.yaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
     ax.set_xlabel("Monthly budget (€, cheapest plan per service)"); ax.set_ylabel("Share of top titles you can watch")
     ax.grid(axis="y", color=GRID, linewidth=0.8)
-    return _finish(fig, ax, "The first €20 buys 65% of what's popular. The next €60 buys 15% more",
-                   "Best possible coverage for each monthly budget (solved exactly as an integer programme)",
+    return _finish(fig, ax, "The first €20 buys 65% of what's popular. The next €60 adds only 15 points",
+                   "Share of popular titles you can watch with the best combination of services at each monthly price",
                    s["snapshot_date"], "02_budget_frontier")
 
 
@@ -86,7 +86,7 @@ def coverage_by_k(c, s):
     ax.set_xlabel("Number of paid subscriptions (best possible combination)"); ax.set_ylabel("Coverage")
     ax.grid(axis="y", color=GRID, linewidth=0.8); ax.legend(frameon=False, loc="lower right", fontsize=8.5)
     return _finish(fig, ax, "Series are harder to collect than films",
-                   "Coverage with the best 1 to 6 paid services, free services always included",
+                   "Share of popular titles covered by the best 1 to 6 paid services (free services included)",
                    s["snapshot_date"], "03_coverage_by_k")
 
 
