@@ -34,9 +34,10 @@ md("""**What it means:** one well-chosen service covers 41%, three cover 65%, an
 md("""## 3. What does coverage cost?
 Same idea, but with prices: for every monthly budget from €0 to €90, which combination covers the most? Prices are the cheapest monthly plan per service in Germany, ad tiers included (sources in `data/prices_de.csv`)."""),
 code("""fr = pd.read_csv(P / "budget_frontier.csv")
+F.what_money_buys(fr, s)
 F.budget_frontier(fr, s)
 fr.rename(columns={"monthly_eur": "cost per month (€)", "coverage": "share covered"})[["stack", "cost per month (€)", "share covered"]]"""),
-md("""**What it means:** the first €20 a month (Disney+, HBO Max, Netflix) buys 65% of what's popular. The next €60 buys only about 15 points more. For most viewers, three subscriptions are the sweet spot; beyond that, they pay a lot for little."""),
+md("""**What it means:** €20 a month (Disney+, HBO Max, Netflix) gets you 65% of popular titles. Paying four times as much, for all 10 big services, only gets you to 80%. For most viewers three subscriptions are the sweet spot; beyond that they pay a lot for little."""),
 md("""## 4. Who has what, and who has it alone?
 A title is "exclusive" if no other subscription or free service in Germany carries it."""),
 code("""e = pd.read_csv(P / "exclusivity.csv")
@@ -55,7 +56,7 @@ Popular titles with no subscription or free option in Germany, most popular firs
 code("""d = pd.read_csv(P / "dead_ends.csv")
 print(d.groupby(["status", "media_type"]).size().unstack())
 d.head(20)[["media_type", "original_title", "release_date", "popularity_rank", "status"]]"""),
-md("""**What it means:** 161 popular titles have no subscription home in Germany, and 116 of them are series. JustWatch TV currently carries 8 of the top 1,000, all also available elsewhere. Ranked by demand, this list is a ready-made shortlist of what a service like JustWatch TV could license to fill the gaps."""),
+md("""**What it means:** 161 popular titles aren't on any subscription in Germany (you can only rent or buy them, or not get them at all), and 116 of them are series. JustWatch TV currently carries 8 of the top 1,000, all also available elsewhere. Ranked by demand, this list is a ready-made shortlist of what a service like JustWatch TV could license to fill the gaps."""),
 md("""## 7. Does it hold if bigger hits count more?
 So far rank 1 and rank 480 count the same. Weighting each title by its popularity score instead:"""),
 code("""pd.read_csv(P / "coverage_curve_weighted.csv")[["k", "optimal_stack", "optimal_coverage"]].rename(
