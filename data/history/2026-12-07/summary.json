@@ -1,0 +1,221 @@
+{
+  "release_year": null,
+  "snapshot_date": "2026-12-07",
+  "region": "DE",
+  "titles_per_type": 500,
+  "min_votes": 50,
+  "movie_release_cutoff_days": 120,
+  "tv_excluded_genres": "news, talk, soap",
+  "source": "TMDB API; watch-provider data by JustWatch",
+  "titles": 1000,
+  "share_watchable_on_any_subscription_or_free": 0.839,
+  "share_rent_buy_only": 0.07,
+  "share_not_available": 0.091,
+  "coverage_free_only": 0.16,
+  "best_single_service": "Disney+",
+  "coverage_by_k_optimal": {
+    "1": 0.414,
+    "2": 0.553,
+    "3": 0.651,
+    "4": 0.695,
+    "5": 0.732,
+    "6": 0.758
+  },
+  "budget_frontier": [
+    {
+      "budget_eur": 0,
+      "stack": "",
+      "monthly_eur": 0,
+      "coverage": 0.16
+    },
+    {
+      "budget_eur": 6,
+      "stack": "HBO Max",
+      "monthly_eur": 5.99,
+      "coverage": 0.307
+    },
+    {
+      "budget_eur": 7,
+      "stack": "Disney+",
+      "monthly_eur": 6.99,
+      "coverage": 0.414
+    },
+    {
+      "budget_eur": 13,
+      "stack": "Disney+ + HBO Max",
+      "monthly_eur": 12.98,
+      "coverage": 0.553
+    },
+    {
+      "budget_eur": 19,
+      "stack": "Disney+ + HBO Max + Paramount+",
+      "monthly_eur": 18.97,
+      "coverage": 0.598
+    },
+    {
+      "budget_eur": 20,
+      "stack": "Disney+ + HBO Max + Netflix",
+      "monthly_eur": 19.97,
+      "coverage": 0.651
+    },
+    {
+      "budget_eur": 26,
+      "stack": "Disney+ + HBO Max + Netflix + Paramount+",
+      "monthly_eur": 25.96,
+      "coverage": 0.686
+    },
+    {
+      "budget_eur": 29,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix",
+      "monthly_eur": 28.96,
+      "coverage": 0.695
+    },
+    {
+      "budget_eur": 32,
+      "stack": "Disney+ + HBO Max + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 31.95,
+      "coverage": 0.713
+    },
+    {
+      "budget_eur": 35,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+",
+      "monthly_eur": 34.95,
+      "coverage": 0.728
+    },
+    {
+      "budget_eur": 39,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky",
+      "monthly_eur": 38.94,
+      "coverage": 0.732
+    },
+    {
+      "budget_eur": 41,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 40.94,
+      "coverage": 0.752
+    },
+    {
+      "budget_eur": 45,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky",
+      "monthly_eur": 44.93,
+      "coverage": 0.755
+    },
+    {
+      "budget_eur": 46,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+",
+      "monthly_eur": 45.95,
+      "coverage": 0.758
+    },
+    {
+      "budget_eur": 50,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 49.93,
+      "coverage": 0.761
+    },
+    {
+      "budget_eur": 51,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 50.92,
+      "coverage": 0.776
+    },
+    {
+      "budget_eur": 52,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 51.94,
+      "coverage": 0.777
+    },
+    {
+      "budget_eur": 60,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 59.91,
+      "coverage": 0.785
+    },
+    {
+      "budget_eur": 62,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 61.92,
+      "coverage": 0.792
+    },
+    {
+      "budget_eur": 71,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 70.91,
+      "coverage": 0.797
+    },
+    {
+      "budget_eur": 72,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 71.91,
+      "coverage": 0.798
+    },
+    {
+      "budget_eur": 81,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 80.9,
+      "coverage": 0.803
+    }
+  ],
+  "unmapped_providers": [
+    "AXN Black Amazon Channel",
+    "AXN White Amazon Channel",
+    "Adrenalin Amazon channel",
+    "Allstars Amazon Channel",
+    "Amasia+ Amazon Channel",
+    "Amazon Arthaus Channel",
+    "Animation Digital Network",
+    "Anime Digital Network Amazon Channel",
+    "Aniverse Amazon Channel",
+    "Arthaus+",
+    "Arthaus+ Apple TV channel",
+    "Arthouse CNMA Amazon Channel",
+    "ArthouseCNMA",
+    "BATTLEZONE Amazon Channel",
+    "BBC Player Amazon Channel",
+    "Bloodstream",
+    "CineMix+ Amazon Channel",
+    "Cinema of Hearts Amazon Channel",
+    "Filmlegenden Amazon Channel",
+    "Filmtastic",
+    "Filmtastic Amazon Channel",
+    "Fix And Foxi Amazon Channel",
+    "FlimmerkisteTV Amazon Channel",
+    "Galactic Stream Amazon Channel",
+    "Hayu",
+    "Hayu Amazon Channel",
+    "Hoichoi",
+    "Home of Horror",
+    "Home of Horror Amazon Channel",
+    "Kabel Eins Classics Amazon Channel",
+    "Kinderwelt Amazon Channel",
+    "Kixi",
+    "Kixi Select Amazon Channel",
+    "Kocowa",
+    "Lionsgate+ Amazon Channel",
+    "MGM Plus Amazon Channel",
+    "MIDNIGHT FACTORY Amazon Channel",
+    "Made in Europe Amazon Channel",
+    "Moviedome Plus Amazon Channel",
+    "NFL Game Pass Amazon Channel",
+    "Netzkino Select Amazon Channel",
+    "OUTtv Amazon Channel",
+    "ProSieben Fun Amazon Channel",
+    "RTL Crime Amazon Channel",
+    "RTL Passion Amazon Channel",
+    "Rakuten Viki",
+    "Sat.1 emotions Amazon Channel",
+    "Seven Entertainment Amazon Channel",
+    "Shahid VIP",
+    "Sony Pictures Core Amazon Channel",
+    "Sooner",
+    "Studiocanal Presents ALLSTARS Amazon Channel",
+    "Superfresh Amazon Channel",
+    "Terra X Amazon Channel",
+    "Thrillbox Amazon Channel",
+    "Viaplay Amazon Channel",
+    "WOW Presents Plus",
+    "YouTube Premium",
+    "ZDF Krimi Amazon Channel",
+    "ZDF Select Amazon Channel",
+    "filmingo"
+  ]
+}

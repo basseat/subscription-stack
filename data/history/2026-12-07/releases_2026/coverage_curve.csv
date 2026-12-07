@@ -1,0 +1,19 @@
+k,added,gain,coverage,optimal_stack,optimal_coverage,segment
+1,Netflix,0.2733333333333333,0.30666666666666664,Netflix,0.30666666666666664,all
+2,Amazon Prime Video,0.09333333333333334,0.4,Amazon Prime Video + Netflix,0.4,all
+3,Crunchyroll,0.09,0.49,Amazon Prime Video + Crunchyroll + Netflix,0.49,all
+4,Disney+,0.06833333333333333,0.5583333333333333,Amazon Prime Video + Crunchyroll + Disney+ + Netflix,0.5583333333333333,all
+5,HBO Max,0.058333333333333334,0.6166666666666667,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix,0.6166666666666667,all
+6,WOW / Sky,0.03666666666666667,0.6533333333333333,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix + WOW / Sky,0.6533333333333333,all
+1,Netflix,0.22333333333333333,0.22666666666666666,Netflix,0.22666666666666666,movies
+2,Amazon Prime Video,0.09666666666666666,0.3233333333333333,Amazon Prime Video + Netflix,0.3233333333333333,movies
+3,Disney+,0.06333333333333334,0.38666666666666666,Amazon Prime Video + Disney+ + Netflix,0.38666666666666666,movies
+4,HBO Max,0.05,0.43666666666666665,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.43666666666666665,movies
+5,WOW / Sky,0.03666666666666667,0.47333333333333333,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,0.47333333333333333,movies
+6,Paramount+,0.016666666666666666,0.49,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky,0.49,movies
+1,Netflix,0.3233333333333333,0.38666666666666666,Netflix,0.38666666666666666,series
+2,Crunchyroll,0.17666666666666667,0.5633333333333334,Crunchyroll + Netflix,0.5633333333333334,series
+3,Amazon Prime Video,0.09,0.6533333333333333,Amazon Prime Video + Crunchyroll + Netflix,0.6533333333333333,series
+4,Disney+,0.07333333333333333,0.7266666666666667,Amazon Prime Video + Crunchyroll + Disney+ + Netflix,0.7266666666666667,series
+5,HBO Max,0.06666666666666667,0.7933333333333333,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix,0.7933333333333333,series
+6,Apple TV,0.03666666666666667,0.83,Amazon Prime Video + Apple TV + Crunchyroll + Disney+ + HBO Max + Netflix,0.83,series
