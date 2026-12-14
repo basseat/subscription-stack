@@ -1,0 +1,19 @@
+k,added,gain,coverage,optimal_stack,optimal_coverage,segment
+1,Disney+,0.254,0.416,Disney+,0.416,all
+2,HBO Max,0.135,0.551,Disney+ + HBO Max,0.551,all
+3,Netflix,0.097,0.648,Disney+ + HBO Max + Netflix,0.648,all
+4,Amazon Prime Video,0.044,0.692,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.692,all
+5,WOW / Sky,0.038,0.73,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,0.73,all
+6,Paramount+,0.026,0.756,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky,0.756,all
+1,Disney+,0.368,0.448,Disney+,0.448,movies
+2,HBO Max,0.184,0.632,Disney+ + HBO Max,0.632,movies
+3,Netflix,0.082,0.714,Disney+ + HBO Max + Netflix,0.714,movies
+4,Amazon Prime Video,0.058,0.772,Amazon Prime Video + Disney+ + HBO Max + Netflix,0.772,movies
+5,WOW / Sky,0.046,0.818,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,0.818,movies
+6,MagentaTV,0.024,0.842,Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + WOW / Sky,0.842,movies
+1,Netflix,0.158,0.402,Netflix,0.402,series
+2,Disney+,0.112,0.514,Disney+ + Netflix,0.514,series
+3,HBO Max,0.068,0.582,Disney+ + HBO Max + Netflix,0.582,series
+4,Crunchyroll,0.046,0.628,Crunchyroll + Disney+ + HBO Max + Netflix,0.628,series
+5,Paramount+,0.042,0.67,Crunchyroll + Disney+ + HBO Max + Netflix + Paramount+,0.67,series
+6,Amazon Prime Video,0.026,0.696,Amazon Prime Video + Crunchyroll + Disney+ + HBO Max + Netflix + Paramount+,0.696,series

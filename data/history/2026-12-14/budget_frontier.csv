@@ -1,0 +1,20 @@
+budget_eur,stack,monthly_eur,coverage
+0,,0.0,0.162
+6,HBO Max,5.99,0.307
+7,Disney+,6.99,0.416
+13,Disney+ + HBO Max,12.98,0.551
+19,Disney+ + HBO Max + Paramount+,18.97,0.599
+20,Disney+ + HBO Max + Netflix,19.97,0.648
+26,Disney+ + HBO Max + Netflix + Paramount+,25.96,0.687
+29,Amazon Prime Video + Disney+ + HBO Max + Netflix,28.96,0.692
+32,Disney+ + HBO Max + Netflix + Paramount+ + RTL+,31.95,0.71
+35,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+,34.95,0.729
+39,Amazon Prime Video + Disney+ + HBO Max + Netflix + WOW / Sky,38.94,0.73
+41,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+,40.94,0.748
+45,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky,44.93,0.756
+51,Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky,50.92,0.773
+60,Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky,59.91,0.778
+61,Amazon Prime Video + Apple TV + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky,60.91,0.781
+70,Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky,69.9,0.786
+72,Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,71.91,0.789
+81,Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky,80.9,0.792
