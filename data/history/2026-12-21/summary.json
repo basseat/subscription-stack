@@ -1,0 +1,214 @@
+{
+  "release_year": null,
+  "snapshot_date": "2026-12-21",
+  "region": "DE",
+  "titles_per_type": 500,
+  "min_votes": 50,
+  "movie_release_cutoff_days": 120,
+  "tv_excluded_genres": "news, talk, soap",
+  "source": "TMDB API; watch-provider data by JustWatch",
+  "titles": 1000,
+  "share_watchable_on_any_subscription_or_free": 0.823,
+  "share_rent_buy_only": 0.071,
+  "share_not_available": 0.106,
+  "coverage_free_only": 0.158,
+  "best_single_service": "Disney+",
+  "coverage_by_k_optimal": {
+    "1": 0.379,
+    "2": 0.522,
+    "3": 0.625,
+    "4": 0.664,
+    "5": 0.698,
+    "6": 0.726
+  },
+  "budget_frontier": [
+    {
+      "budget_eur": 0,
+      "stack": "",
+      "monthly_eur": 0,
+      "coverage": 0.158
+    },
+    {
+      "budget_eur": 6,
+      "stack": "HBO Max",
+      "monthly_eur": 5.99,
+      "coverage": 0.307
+    },
+    {
+      "budget_eur": 7,
+      "stack": "Disney+",
+      "monthly_eur": 6.99,
+      "coverage": 0.379
+    },
+    {
+      "budget_eur": 13,
+      "stack": "Disney+ + HBO Max",
+      "monthly_eur": 12.98,
+      "coverage": 0.522
+    },
+    {
+      "budget_eur": 19,
+      "stack": "Disney+ + HBO Max + Paramount+",
+      "monthly_eur": 18.97,
+      "coverage": 0.569
+    },
+    {
+      "budget_eur": 20,
+      "stack": "Disney+ + HBO Max + Netflix",
+      "monthly_eur": 19.97,
+      "coverage": 0.625
+    },
+    {
+      "budget_eur": 26,
+      "stack": "Disney+ + HBO Max + Netflix + Paramount+",
+      "monthly_eur": 25.96,
+      "coverage": 0.663
+    },
+    {
+      "budget_eur": 30,
+      "stack": "Disney+ + HBO Max + Netflix + WOW / Sky",
+      "monthly_eur": 29.95,
+      "coverage": 0.664
+    },
+    {
+      "budget_eur": 32,
+      "stack": "Disney+ + HBO Max + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 31.95,
+      "coverage": 0.688
+    },
+    {
+      "budget_eur": 35,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+",
+      "monthly_eur": 34.95,
+      "coverage": 0.698
+    },
+    {
+      "budget_eur": 41,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 40.94,
+      "coverage": 0.72
+    },
+    {
+      "budget_eur": 45,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + WOW / Sky",
+      "monthly_eur": 44.93,
+      "coverage": 0.726
+    },
+    {
+      "budget_eur": 50,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+",
+      "monthly_eur": 49.93,
+      "coverage": 0.729
+    },
+    {
+      "budget_eur": 51,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 50.92,
+      "coverage": 0.746
+    },
+    {
+      "budget_eur": 60,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 59.91,
+      "coverage": 0.754
+    },
+    {
+      "budget_eur": 61,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 60.91,
+      "coverage": 0.755
+    },
+    {
+      "budget_eur": 62,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 61.92,
+      "coverage": 0.76
+    },
+    {
+      "budget_eur": 70,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 69.9,
+      "coverage": 0.763
+    },
+    {
+      "budget_eur": 71,
+      "stack": "Amazon Prime Video + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 70.91,
+      "coverage": 0.765
+    },
+    {
+      "budget_eur": 72,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 71.91,
+      "coverage": 0.768
+    },
+    {
+      "budget_eur": 81,
+      "stack": "Amazon Prime Video + Apple TV + Disney+ + HBO Max + Joyn + MagentaTV + Netflix + Paramount+ + RTL+ + WOW / Sky",
+      "monthly_eur": 80.9,
+      "coverage": 0.773
+    }
+  ],
+  "unmapped_providers": [
+    "AXN Black Amazon Channel",
+    "AXN White Amazon Channel",
+    "Allstars Amazon Channel",
+    "Amasia+ Amazon Channel",
+    "Amazon Arthaus Channel",
+    "Animation Digital Network",
+    "Anime Digital Network Amazon Channel",
+    "Aniverse Amazon Channel",
+    "Arthaus+",
+    "Arthaus+ Apple TV channel",
+    "Arthouse CNMA Amazon Channel",
+    "ArthouseCNMA",
+    "BATTLEZONE Amazon Channel",
+    "BBC Player Amazon Channel",
+    "Bloodstream",
+    "CineMix+ Amazon Channel",
+    "Cinema of Hearts Amazon Channel",
+    "Discovery+",
+    "Discovery+ Amazon Channel",
+    "Filmlegenden Amazon Channel",
+    "Filmtastic",
+    "Filmtastic Amazon Channel",
+    "Fix And Foxi Amazon Channel",
+    "FlimmerkisteTV Amazon Channel",
+    "Galactic Stream Amazon Channel",
+    "Hayu",
+    "Hayu Amazon Channel",
+    "HistoryPlay Amazon Channel",
+    "Hoichoi",
+    "Home of Horror",
+    "Home of Horror Amazon Channel",
+    "Kabel Eins Classics Amazon Channel",
+    "Kidjo TV Amazon Channel",
+    "Kinderwelt Amazon Channel",
+    "Kixi",
+    "Kixi Select Amazon Channel",
+    "Kocowa",
+    "Lionsgate+ Amazon Channel",
+    "MGM Plus Amazon Channel",
+    "Made in Europe Amazon Channel",
+    "Moviedome Plus Amazon Channel",
+    "Netzkino Select Amazon Channel",
+    "OUTtv Amazon Channel",
+    "ProSieben Fun Amazon Channel",
+    "Queer Cinemab Amazon Channel",
+    "RTL Crime Amazon Channel",
+    "RTL Passion Amazon Channel",
+    "Rakuten Viki",
+    "Sat.1 emotions Amazon Channel",
+    "Seven Entertainment Amazon Channel",
+    "Shahid VIP",
+    "Sony Pictures Core Amazon Channel",
+    "Sooner",
+    "Studiocanal Presents ALLSTARS Amazon Channel",
+    "Superfresh Amazon Channel",
+    "Terra X Amazon Channel",
+    "WOW Presents Plus",
+    "YouTube Premium",
+    "ZDF Krimi Amazon Channel",
+    "ZDF Select Amazon Channel"
+  ]
+}
